@@ -3,6 +3,7 @@
   --color-text: #FDFDFF;
   --color-bg: #393D3F;
   --color-other: #6A8E7F;
+  --color-muted: #A9C4B8;
   --font-mono: "Ubuntu Sans Mono", Consolas, monospace;
 }
 
@@ -62,20 +63,33 @@ body {
   }
 }
 
+.interests {
+  color: var(--color-muted);
+}
+
+.interests span {
+  white-space: nowrap;
+}
+
 /* projects */
 .projects-section {
-  margin-top: 40px;
-  padding-top: 24px;
-  border-top: 2px solid #6A8E7F;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-border);
 }
 
 .section-title {
-  font-size: 1.3rem;
-  margin: 0 0 24px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 0 0 20px;
 }
 
 .project {
-  margin-bottom: 28px;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  column-gap: 24px;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
 }
 
 .project:last-child {
@@ -83,17 +97,25 @@ body {
 }
 
 .project h3 {
-  font-size: 1rem;
-  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
 }
 
 .project p {
-  margin: 8px 0 0;
+  margin: 6px 0 0;
 }
 
+.project .project-date,
 .project .project-meta {
   margin: 0;
   font-size: 0.85rem;
-  opacity: 0.75;
+  color: var(--color-muted);
 }
 
+@media (max-width: 600px) {
+  .project {
+    grid-template-columns: 1fr;
+  }
+}
