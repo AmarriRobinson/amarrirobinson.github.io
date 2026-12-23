@@ -62,4 +62,38 @@ body {
   }
 }
 
+/* projects */
+.projects-section {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 2px solid #6A8E7F;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  margin: 0 0 24px;
+}
+
+.project {
+  margin-bottom: 28px;
+}
+
+.project:last-child {
+  margin-bottom: 0;
+}
+
+.project h3 {
+  font-size: 1rem;
+  margin: 0 0 4px;
+}
+
+.project p {
+  margin: 8px 0 0;
+}
+
+.project .project-meta {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
 
