@@ -71,6 +71,28 @@ body {
   white-space: nowrap;
 }
 
+/* tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 36px;
+}
+
+.tabs a {
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.tabs a:hover,
+.tabs a:focus-visible,
+.tabs a[aria-current="page"] {
+  color: var(--color-text);
+  border-bottom-color: var(--color-border);
+}
+
 /* link buttons */
 .links {
   display: flex;
@@ -139,4 +161,32 @@ body {
   .project {
     grid-template-columns: 1fr;
   }
+}
+
+/* writing */
+.poem {
+  max-width: 620px;
+  margin: 0 auto 32px;
+}
+
+.poem + .poem {
+  padding-top: 32px;
+  border-top: 1px solid var(--color-border);
+}
+
+.poem h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 24px;
+}
+
+.poem-text p {
+  margin: 0 0 24px;
+}
+
+/* each line of a poem; if a long line wraps, the leftover part is indented */
+.poem-text span {
+  display: block;
+  padding-left: 2em;
+  text-indent: -2em;
 }
